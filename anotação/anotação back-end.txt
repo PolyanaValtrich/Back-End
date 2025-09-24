@@ -1,0 +1,10 @@
+BACK-END
+.atribuindo evento no JS 
+  - escolha um ou mais elementos HTML 
+  - atribuir o evento ao elemento(s) escolhidos 
+  - atribuir uma função ao evento 
+
+await => manda o codigo esperar (ele congela ate ele receber uma nova função)
+async => vc usa ele quando vc quer literalmente congelar o codigo para ele poder esperar receber respostas do banca de dados
+
+o await é so usado quando a usa api esta em outro arquivo, e vc vai referenciar sua api com o arquivo q vc esta usando 

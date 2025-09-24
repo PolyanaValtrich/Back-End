@@ -1,0 +1,10 @@
+protocolo ------- endereço ------- 
+(metodo de       (ip dominio)
+comunicação) 
+
+http://192.168.1.15:3000/perfil/1
+
+get => consultar 
+post => cadastrar 
+put => alterar 
+delete => excluir 

@@ -1,0 +1,12 @@
+criando e exibindo elementos com JS 
+1. criar o(s) elemento(s) HTML =>
+   document.createElement("tag")
+2. dar a(s) propriedades(s) que voce quer 
+3. colocar o elemento na tela 
+   3.1 procurar o elemento onde voce quer que apareça 
+   3.2 colocar o novo elemento 
+
+ABAIXAR:  
+1- baixar o projeto do GitHub
+2- abrir o terminal dentro do projeto na pasta onde esta o arquivo packaye.json
+3- rodar o comando NPM I no terminal
