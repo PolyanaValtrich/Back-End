@@ -1,0 +1,3 @@
+método e funções comuns em listas:
+	find() => retorna o PRIMEIRO OBJETO da lista que satisfazem a condição
+	filter() => retorna TODOS OS ITENS da lista que satisfazem a codição
